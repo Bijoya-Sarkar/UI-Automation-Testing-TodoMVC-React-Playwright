@@ -1,0 +1,5 @@
+1.Add a new To-Do:Buy Groceries
+2.Add another:Pay Bills
+3.Mark 'Buy Groceries' as completed
+4.Delete 'Pay Bill'
+5.Add assertions for visibility and text
